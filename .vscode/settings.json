@@ -1,0 +1,24 @@
+{
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-21",
+            "path": "C:\\Program Files\\Java\\jdk-21",
+            "default": true
+        },
+        {
+            "name": "JavaSE-23",
+            "path": "C:\\Program Files\\Java\\jdk-23"
+        }
+    ],
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.import.maven.enabled": true,
+    "java.project.sourcePaths": [
+        "demo/src/main/java"
+    ],
+    "java.project.referencedLibraries": [],
+    "files.exclude": {
+        "**/.classpath": true,
+        "**/.project": true
+    },
+    "java.compile.nullAnalysis.mode": "automatic"
+}
